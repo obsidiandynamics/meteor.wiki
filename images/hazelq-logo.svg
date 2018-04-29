@@ -16,7 +16,7 @@
    id="svg8"
    inkscape:version="0.92.1 r"
    sodipodi:docname="hazelq-logo.svg"
-   inkscape:export-filename="/Users/emil/code/socketx.wiki/images/socketx-logo.png"
+   inkscape:export-filename="/Users/emil/code/wiki/hazelq.wiki/images/hazelq-logo.png"
    inkscape:export-xdpi="244.56"
    inkscape:export-ydpi="244.56">
   <defs
@@ -28,16 +28,16 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="2"
-     inkscape:cx="43.025815"
-     inkscape:cy="70.694268"
+     inkscape:zoom="4"
+     inkscape:cx="59.678728"
+     inkscape:cy="34.876357"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
      inkscape:window-width="1280"
-     inkscape:window-height="800"
+     inkscape:window-height="756"
      inkscape:window-x="0"
-     inkscape:window-y="0"
+     inkscape:window-y="22"
      inkscape:window-maximized="0"
      fit-margin-top="0"
      fit-margin-left="0"
@@ -58,7 +58,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -89,13 +89,13 @@
        sodipodi:nodetypes="ccccc"
        inkscape:connector-curvature="0"
        id="path4890"
-       d="M 17.82344,24.444405 7.0816559,18.412146 7.0971359,22.728539 17.81905,28.85487 Z"
+       d="M 17.905291,24.461945 7.0465768,18.453072 7.0557848,22.703734 17.900901,28.87241 Z"
        style="fill:#401df3;fill-opacity:0.86263733;stroke:none;stroke-width:0.30371672px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
     <path
        sodipodi:nodetypes="ccccc"
        inkscape:connector-curvature="0"
        id="path4892"
-       d="m 10.845147,12.56663 -0.0038,12.258712 -3.7442321,-2.096803 -0.0554,-12.348606 z"
+       d="M 10.845147,12.56663 10.812116,24.825342 7.0557848,22.703734 7.0417148,10.379933 Z"
        style="fill:#cb00e8;fill-opacity:0.8627451;stroke:none;stroke-width:0.30371672px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
     <path
        sodipodi:nodetypes="ccccc"
@@ -111,14 +111,14 @@
        sodipodi:nodetypes="ccccc" />
     <path
        id="path4898"
-       d="m 7.0816559,18.412146 0.01547,4.316393 3.7444921,2.096561 0.0099,-4.355515 z"
-       style="fill:#371df3;fill-opacity:1;stroke:none;stroke-width:0.30371672px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 7.0465768,18.453072 0.00921,4.250662 3.7563292,2.121608 0.0063,-4.272071 z"
+       style="fill:#7f00e8;fill-opacity:1;stroke:none;stroke-width:0.30371672000000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="ccccc" />
     <path
        id="path4900"
        d="M 17.705781,4.154501 13.93689,6.35894 17.71824,8.5275971 21.48971,6.3118421 Z"
-       style="fill:#8700e8;fill-opacity:1;stroke:none;stroke-width:0.18940447;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#371df3;fill-opacity:0.56593406;stroke:none;stroke-width:0.18940447;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="ccccc" />
   </g>
