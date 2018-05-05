@@ -1,1 +1,1 @@
-HazelQ wiki
+Meteor wiki
